@@ -1,0 +1,199 @@
+
+/* Apply common styles to all elements */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 24px;
+    color: #1e293b;
+}
+
+/* Main application card */
+
+.container {
+    width: 100%;
+    max-width: 480px;
+
+    background: white;
+    padding: 32px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+h1 {
+    color: #312e81;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Form elements */
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+textarea,
+input {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+textarea:focus,
+input:focus {
+    outline: 2px solid #6366f1;
+    border-color: #6366f1;
+}
+
+/* Width and height layout */
+
+.dimensions {
+    display: flex;
+    gap: 16px;
+    margin: 20px 0;
+}
+
+.input-group {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    padding: 14px;
+
+    background: #4f46e5;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* QR code result */
+
+#result {
+    text-align: center;
+    margin-top: 28px;
+}
+
+#result h2 {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+#qrImage {
+    display: block;
+    max-width: 100%;
+    height: auto;
+
+    margin: 0 auto 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+#downloadBtn {
+    background: #059669;
+}
+
+#downloadBtn:hover {
+    background: #047857;
+}
+
+/* Error messages */
+
+.error {
+    color: #b91c1c;
+    background: #fef2f2;
+
+    padding: 12px;
+    margin-top: 16px;
+
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 24px;
+
+    color: #64748b;
+    font-size: 12px;
+}
+
+footer a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #4f46e5;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .dimensions {
+        flex-direction: column;
+    }
+}
